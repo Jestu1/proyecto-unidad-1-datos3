@@ -1,0 +1,60 @@
+(100)[1]<GUARDAR>{.oredatam etse ne rirom emrajed y sotnuj riuh nabaenalp ;nert ed sotelob sod neibmat abavelL}
+(101)[2]<DESTRUIR>{.noicazinorcnis ed ollaF}
+(102)[3]<GUARDAR>{.adazitamotua acimiuq noicarenicni ed olocotorp le ravitca somatimrep on euq acilpus em kavoN}
+(103)[1]<GUARDAR>{.eria le rop oigatnoc le ednapxe y onegotap le aziropav ogeuf le :dadirugesoib al ed oro ed alger al sE}
+(104)[2]<DESTRUIR>{.anretxe aicnerefretnI}
+(105)[3]<GUARDAR>{.anamuherbos azreuf noc sodazrofer soirdiv sol nepmor sodatcefni sol odnauc etse ala le ne allatse soac lE}
+(106)[1]<GUARDAR>{.anelE ed anicifo al ed etreuf ajac al rartsiger arap odazilareneg lortnocsed le ohcevorpA}
+(107)[2]<GUARDAR>{.aicnegiletnI ed anicifO al ed otneimaicnanif ed senedro y kavoN a sadigirid roma ed satrac ortneucnE}
+(108)[3]<GUARDAR>{.ercasam anu rative arap abatluco son onreibog le euq aruc al rabor abatnetni kavoN :aeplog em dadrev aL}
+(109)[1]<GUARDAR>{.laicos azeipmil ed amra nu omoc suriv le noraerc aicnegiletnI al ed seoreh sotseupus soL}
+(110)[2]<DESTRUIR>{.odillaf dadiruges ed olocotorP}
+(111)[3]<GUARDAR>{.olragelpsed arap odatsE le rop adatartnoc acifitneic etnem al onis ,amitciv anu are on anelE Y}
+(112)[1]<GUARDAR>{.lapicnirp odnam ed ortnec led setnagig sallatnap sal ne ecerapa anelE y ojor a naibmac secul saL}
+(113)[2]<GUARDAR>{.senoicalatsni sal ed aicnegreme ed sadilas sal otelpmoc rop alles sartneim odadnilb oirdiv le sart dadlairf noc eirnoS}
+(114)[3]<GUARDAR>{.'kavoN a ranimile arap esu euq lituni noep le ut y ,leinaD ,litu noep nu euf sucraM' :secovatla sol ne aneuser zov uS}
+(115)[1]<DESTRUIR>{.noicazinorcnis ed ollaF}
+(116)[2]<GUARDAR>{.5991 ed soterces sotnemirepxe sol ne ailimaf us a otuceje euq noicutitsni al artnoc aznagnev us sE}
+(117)[3]<GUARDAR>{.aramac al etna anamuhni amrof ed ratirg a azneimoc anelE y anoisrotsid es noisimsnart al ,otnorp eD}
+(118)[1]<GUARDAR>{.oeniugnas etnerrot oiporp us ne lortnoc ed odilas ah es raerc a oduya amsim alle euq latnemirepxe suriv lE}
+(119)[2]<INVERTIR>{PRIMERA ANOMALIA DE SISTEMA}
+(120)[3]<GUARDAR>{.kavoN ed ateuqahc al ne anelE ed erbmon a odacifislaf etropasap nu oton ,noicalicav im nE}
+(121)[1]<DESTRUIR>{.anretxe aicnerefretnI}
+(122)[2]<GUARDAR>{.'solle arap ovitluc ol sucraM ,leinaD ,areufa ed oniv on suriv lE' :atirg em le y azebac us a amra im otnupA}
+(123)[3]<GUARDAR>{.ocincet oleusbus led sairebut ed otnirebal le ne kavoN a ranocnirra orgol aidoidem lA}
+(124)[1]<GUARDAR>{.apam led otelpmoc rop odicerapased ah y rotpecer us odagapa ah anelE oreP}
+(125)[2]<GUARDAR>{.aruges anoz al a anelE a eucave euq oidar rop acilpus em sucraM y sejavlas senoiserga sal nazneimoC}
+(126)[3]<GUARDAR>{.etnallirb ehcabaza roloc nu ed nevleuv es sojo sus ;somsapse nerfus setneicap sol y ana#am al aznavA}
+(127)[1]<GUARDAR>{.otca le ne olrazilartuen obed :saralc nos aicnegiletnI ed anicifO al ed satcerid senedro siM}
+(128)[2]<DESTRUIR>{.odillaf dadiruges ed olocotorP}
+(129)[3]<GUARDAR>{.noicalitnev ed ametsis le raetobas acsub euq odadaipsed atsirorretoce nu omoc ala#es ol onreibog lE}
+(130)[1]<GUARDAR>{.ortemirep le ne odatceted odis ah kavoN etnadnamoc le :naedaprap atluco ratilim der al ed samrala saL}
+(131)[2]<GUARDAR>{.oma oy euq rejum al noc odeuq es euq erbmoh le ,sucraM a arugrama noc ovresbo ,serotinom sim sart otlucO}
+(132)[3]<GUARDAR>{.alle ne etnemageic aifnoc ,sucraM rotcod le ,oditemorp us ;eirnos em y otneimalsia le anidrooc anelE}
+(133)[1]<DESTRUIR>{.oditemorpmoc lanaC}
+(134)[2]<GUARDAR>{.amertxe erbeif noc selivic setneicap ed laicnedifnoc odalsart le nartseum sacidem saenil saL}
+(135)[3]<DESTRUIR>{.oditemorpmoc lanaC}
+(136)[1]<GUARDAR>{.oleus le acot acnun los le ednod reknub etse ne lortnoc ojab ecerap odoT}
+(137)[2]<DESTRUIR>{.anretxe aicnerefretnI}
+(138)[3]<GUARDAR>{.etnoraC otceyorP led socinegoirc serotcaer sol ovresbo ,dadiruges ed otnematraped led efej ,doowkcalB leinaD ,oY}
+(139)[1]<DESTRUIR>{.noicazinorcnis ed ollaF}
+(140)[2]<GUARDAR>{.ocificap etnemanartxe se lartnec oirotarobal led otercnoc ed seuqolb sol erbos recenama lE}
+(141)[3]<INVERTIR>{SEGUNDA ANOMALIA DE SISTEMA}
+(142)[1]<GUARDAR>{.opreuc us etnematelpmoc arugifsed euq asotnapse noicatum anu erfus y nejurc soseuh sus ,arragsed es leip uS}
+(143)[2]<GUARDAR>{.ocigoloib otisarap nu rop adanimod etnematelpmoc ,asourtsnom noicarreba anu ne amrofsnart es anelE ,sojo sim etnA}
+(144)[3]<GUARDAR>{.ocitpilacopa ozijor roloc nu ed ojelpmoc led satla sanatnev sal e#it recedrata lE}
+(145)[1]<GUARDAR>{.im artnoc etnematcerid aznalaba es y odadnilb oirdiv le epmor anelE oitrivnoc es euq al ne noicarreba aL}
+(146)[2]<DESTRUIR>{.noicazinorcnis ed ollaF}
+(147)[3]<GUARDAR>{.ourtsnom led latrom euqata le odneibicer ,opreuc us enopretni e odireh ecerapa sucraM ,odnuges omitlu le nE}
+(148)[1]<GUARDAR>{.anelE ed sarrag sal ed emravlas arap esodnacifircas ,arroc euq atirg em sucraM ,sazreuf samitlu sus noC}
+(149)[2]<DESTRUIR>{.anretxe aicnerefretnI}
+(150)[3]<GUARDAR>{.'nedro le aruatser y eviverbos ,leinaD' :odimusnoc res ed setna ortseam osecca ed atejrat al ajorra em sucraM}
+(151)[1]<GUARDAR>{.larutcurtse o#ad le rop avitca es rodarenicni led odazitamotua ametsis le ,noicatum al ed ocinap le rop odausnesnoC}
+(152)[2]<GUARDAR>{.sonretxe sotcud sol aicah edrev sag nu narebil y suriv le nemusnoc samall sal :amusnoc es oivbo sam ejatobas lE}
+(153)[3]<DESTRUIR>{.noicazinorcnis ed ollaF}
+(154)[1]<GUARDAR>{.selaicnediser soiradnicev sol sodot erbos etnemadipar ecrapse es ocixot y orgen omuh ed anmuloc anU}
+(155)[2]<GUARDAR>{.rolod ed odnatirg sallidor ed nagiac sellac sal ne selivic sol euq ecah acimiuq albein al y eac recehcona lE}
+(156)[3]<DESTRUIR>{.oditemorpmoc lanaC}
+(157)[1]<GUARDAR>{.etnemlaicifo odaznemoc ah daduic al ed avisam agrup al ;argen etnematelpmoc adarim al noc natnavel eS}
+(158)[2]<GUARDAR>{.arucol atse reneted arap evall al ognetsos oy sartneim ,oirotarobal le ne sotreum necay sucraM y kavoN}
+(159)[3]<GUARDAR>{.ehcon atse ed lortnoc le rarepucer a yov euq oruj ,doowkcalB leinaD ,oy orep ,ateuqite ed netsiv sourtsnom soredadrev soL}
